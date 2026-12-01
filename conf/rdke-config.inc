@@ -28,8 +28,8 @@ BBMASK .= "|${RDKROOT}/rdke/common/meta-oss-reference/recipes-support/jansson/ja
 
 #RDKE-292 Bring size Optimization across all layers.
 OPTIMIZE_DEFAULT = "-Os"
-FULL_OPTIMIZATION = "${OPTIMIZE_DEFAULT} -pipe ${DEBUG_FLAGS}"
+FULL_OPTIMIZATION = "${OPTIMIZE_DEFAULT} -pipe"
 
 #Removing fstackprotector and fortify source
-SECURITY_CFLAGS:remove = " -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Wno-error=format-security -Wno-error=unused-result"
+SECURITY_CFLAGS:remove = " -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -Wno-error=unused-result"
 SECURITY_LDFLAGS:remove = " -fstack-protector"
