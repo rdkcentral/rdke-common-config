@@ -23,7 +23,7 @@ DISTRO_FEATURES:append = " enable_ralf"
 DISTRO_FEATURES:append = " enable_bolt_apps"
 DISTRO_FEATURES:append = " appgateway_sceneset"
 
-# ResourceMonitor plugin is only activated on RDKM devices, not on EntOS
+# ResourceMonitor plugin is only enabled on RDKM devices
 DISTRO_FEATURES:append = " enable_resourcemonitor"
 
 # GDB has incompatible gplv3 license, disable by default
