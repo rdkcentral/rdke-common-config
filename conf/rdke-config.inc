@@ -31,5 +31,6 @@ OPTIMIZE_DEFAULT = "-Os"
 FULL_OPTIMIZATION = "${OPTIMIZE_DEFAULT} -pipe ${DEBUG_FLAGS}"
 
 #Removing fstackprotector and fortify source
-SECURITY_CFLAGS:remove = " -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Wno-error=format-security -Wno-error=unused-result"
+#SECURITY_CFLAGS:remove = " -fstack-protector -D_FORTIFY_SOURCE=2 -Wformat -Wformat-security -Werror=format-security -Wno-error=format-security -Wno-error=unused-result"
+SECURITY_CFLAGS:remove = " -fstack-protector -D_FORTIFY_SOURCE=2"
 SECURITY_LDFLAGS:remove = " -fstack-protector"
