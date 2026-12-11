@@ -57,3 +57,6 @@ WINDOWMANAGER_RCU_KEYMAP_FILE ?= "/etc/rcu_keymap.json"
 
 # Temporary until RDKMVE-2474 gets resolved
 DISTRO_FEATURES:remove = "build_external_player_interface"
+
+# Removing until opentelemetry is cleared to be used in generic builds
+DISTRO_FEATURES:remove = "thunder_opentelemetry"
