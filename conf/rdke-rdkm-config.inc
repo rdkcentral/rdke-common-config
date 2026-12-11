@@ -62,3 +62,5 @@ DISTRO_FEATURES:remove = "build_external_player_interface"
 APPMGR_DEV_PKGCONFIG = "devoptions"
 #RDKEMW-25128
 ENABLE_PKG_SPECIFIER = "packagespecifier"
+# Remove open telemetry distro until community supports it
+DISTRO_FEATURES:remove = "thunder_opentelemetry"
