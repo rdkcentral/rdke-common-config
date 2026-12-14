@@ -57,6 +57,7 @@ DISTRO_FEATURES:append = " enable_kernel6_cgroupv2"
 
 # Temporary until RDKMVE-2474 gets resolved
 DISTRO_FEATURES:remove = "build_external_player_interface"
+DISTRO_FEATURES:remove = "thunder_opentelemetry"
 
 #RDKEMW-27760
 APPMGR_DEV_PKGCONFIG = "devoptions"
