@@ -66,3 +66,6 @@ DISTRO_FEATURES:remove = "thunder_opentelemetry"
 APPMGR_DEV_PKGCONFIG = "devoptions"
 #RDKEMW-25128
 ENABLE_PKG_SPECIFIER = "packagespecifier"
+
+#RDKEMW-23628 - Resource Monitor
+DISTRO_FEATURES:append = " resource-monitor"
