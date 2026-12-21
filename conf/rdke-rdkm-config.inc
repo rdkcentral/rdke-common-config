@@ -62,6 +62,9 @@ DISTRO_FEATURES:append = " enable_kernel6_cgroupv2"
 DISTRO_FEATURES:remove = "build_external_player_interface"
 DISTRO_FEATURES:remove = "thunder_opentelemetry"
 
+# RDKDEV-1212: To enable DAB feature
+DISTRO_FEATURES:append = " enable-dabadapter"
+
 #RDKEMW-27760
 APPMGR_DEV_PKGCONFIG = "devoptions"
 #RDKEMW-25128
